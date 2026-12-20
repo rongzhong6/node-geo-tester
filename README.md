@@ -4,8 +4,8 @@ v2rayN / Clash Verge 分组节点批量出口地理位置测试工具。
 
 ## 功能
 
-- 读取 v2rayN 的 `guiConfigs/guiNDB.db`，按分组取出节点，启动临时 xray / sing-box 本地 SOCKS 代理逐个测试，这个就在你下的软件位置的目录
-- 读取 Clash Verge 的 `profiles.yaml`（或单个 YAML 配置），启动临时 mihomo 本地代理逐个测试，这个一般在%APPDATA%\io.github.clash-verge-rev.clash-verge-rev\
+- 读取 v2rayN 的 `guiConfigs/guiNDB.db`，按分组取出节点，启动临时 xray / sing-box 本地 SOCKS 代理逐个测试，这个就在你`下的软件位置的目录`
+- 读取 Clash Verge 的 `profiles.yaml`（或单个 YAML 配置），启动临时 mihomo 本地代理逐个测试，这个一般在`%APPDATA%\io.github.clash-verge-rev.clash-verge-rev\`
 - 通过代理访问 Cloudflare trace、ip-api、BrowserLeaks，读取出口 IP 与国家/城市（各检测源可单独开关）
 - 可选 fast.com 下载测速
 - 结果表格显示，支持中英双语即时切换与导出 CSV
