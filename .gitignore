@@ -1,0 +1,5 @@
+v2rayn_geo_tester_config.json
+v2rayn_geo_tester_cache.json
+debug/
+__pycache__/
+*.csv
