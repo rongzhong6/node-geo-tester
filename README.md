@@ -25,7 +25,7 @@ python geo_tester.py
 
 在界面里选择 v2rayN 目录或 Clash 配置，读取分组后开始测试。需要本机有 xray / sing-box / mihomo 可执行文件（v2rayN、Clash Verge 自带，界面里填路径）。
 
-Windows 用户可直接下载 Release 里的 `NodeGeoTester.exe`，免装 Python。
+Windows 用户可直接下载 Release 里的 `NodeGeoTester.exe`，免装 Python。把uninstall.exe放在同一目录，执行后就卸载。
 
 ## 说明
 
